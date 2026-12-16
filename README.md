@@ -28,6 +28,9 @@ STEP 11: Check the routing table in Delhi router and Chennai router using show i
 # OUTPUT
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/e8686cf8-bfed-4743-884d-211cea7e14ab" />
 
+# RESULT
+Thus the computers in multiple networks using Open Shortest Path First Routing Protocol is connected and the connectivity between the computers is verified.
+
 
 
 # EXPT.NO-2 B-IMPLEMENTATION-OF-DISTANCE-VECTOR-ROUTING-PROTOCOL-RIP
